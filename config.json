@@ -1,0 +1,7 @@
+{
+  "token": "",
+  "prefix": "!",
+  "log_channel": null,
+  "mute_role": null,
+  "banned_words": ["badword1", "badword2"]
+}
